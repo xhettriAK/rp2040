@@ -1,0 +1,7 @@
+﻿  rp2040.cpp
+     Creating library C:\Users\RYET\Documents\Discord-CUDA-2.2.0\Discord2\rp2040(firmware)\g305\rp2040_host_dll\x64\Release\rp2040_host_dll.lib and object C:\Users\RYET\Documents\Discord-CUDA-2.2.0\Discord2\rp2040(firmware)\g305\rp2040_host_dll\x64\Release\rp2040_host_dll.exp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 249 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  rp2040_dll.vcxproj -> C:\Users\RYET\Documents\Discord-CUDA-2.2.0\Discord2\rp2040(firmware)\g305\rp2040_host_dll\x64\Release\rp2040_host_dll.dll

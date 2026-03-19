@@ -1,0 +1,5 @@
+C:/Users/RYET/Downloads/g305/host_hid/build/pioasm-install/pioasm/pioasm.exe
+C:/Users/RYET/Downloads/g305/host_hid/build/pioasm-install/pioasm/pioasmTargets.cmake
+C:/Users/RYET/Downloads/g305/host_hid/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+C:/Users/RYET/Downloads/g305/host_hid/build/pioasm-install/pioasm/pioasmConfig.cmake
+C:/Users/RYET/Downloads/g305/host_hid/build/pioasm-install/pioasm/pioasmConfigVersion.cmake

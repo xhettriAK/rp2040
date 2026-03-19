@@ -1,0 +1,5 @@
+halt
+loadfile C:/Users/RYET/Downloads/g305/host_hid/build/host_hid.elf
+r
+go
+exit
